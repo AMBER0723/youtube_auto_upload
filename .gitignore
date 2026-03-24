@@ -1,0 +1,10 @@
+# Node modules
+node_modules/
+
+# Environment / credentials
+credentials.json
+token.json
+
+# Uploaded / local files
+shorts_to_upload/
+uploaded_shorts/
